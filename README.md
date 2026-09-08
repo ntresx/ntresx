@@ -39,4 +39,4 @@ Full-Stack Development · Mobile Development · Software Engineering
 
 ## Connect
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/elnatoresrafi/) · [Email](mailto:ntres.contact@gmail.com)
