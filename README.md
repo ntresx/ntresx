@@ -1,42 +1,85 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,12,18&height=200&section=header&animation=fadeIn" width="100%" alt="banner" />
+
+<br>
+
 # ntresx
 
 Full-Stack Development · Mobile Development · Software Engineering
 
+</div>
+
+<br>
+
 ## Tech Stack
 
-### Languages
+<div align="center">
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=flat)
+![PHP](https://img.shields.io/badge/PHP-21262d?style=flat)
+![Python](https://img.shields.io/badge/Python-21262d?style=flat)
+![Dart](https://img.shields.io/badge/Dart-21262d?style=flat)
+![Flutter](https://img.shields.io/badge/Flutter-21262d?style=flat)
+![Laravel](https://img.shields.io/badge/Laravel-21262d?style=flat)
+![React](https://img.shields.io/badge/React-21262d?style=flat)
+![Node.js](https://img.shields.io/badge/Node.js-21262d?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-21262d?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=flat)
+![Docker](https://img.shields.io/badge/Docker-21262d?style=flat)
 
-### Frameworks & Runtime
+</div>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+<br>
 
-### Database
+## Selected Projects
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Infrastructure
+**Quantumn**
+SaaS platform *(private)*
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### Development Tools
+**[JSON Formatter](https://github.com/ntresx/json-formatter)**
+Developer utility — JSON formatter, validator & minifier (Laravel)
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-000000?style=for-the-badge)
-![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
-![TablePlus](https://img.shields.io/badge/TablePlus-000000?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[UUID Generator](https://github.com/ntresx/uuid-generator)**
+Developer utility — UUID v4/v7 generator
+
+</td>
+<td width="50%" valign="top">
+
+**[Other Projects](https://github.com/ntresx?tab=repositories)**
+Experiments & tools
+
+</td>
+</tr>
+</table>
+
+<br>
 
 ## Connect
 
+<div align="center">
+
 [LinkedIn](https://www.linkedin.com/in/elnatoresrafi/) · [Email](mailto:ntres.contact@gmail.com)
+
+</div>
+
+<br>
+
+<div align="center">
+
+<sub>BUILD · SHIP · IMPROVE</sub>
+
+</div>
